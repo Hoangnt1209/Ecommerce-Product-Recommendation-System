@@ -1,0 +1,13 @@
+.git
+.pytest_cache
+__pycache__
+*.pyc
+.coverage
+coverage.xml
+mlruns/
+checkpoints/
+mlflow.db
+grafana/
+prometheus/
+venv/
+.env
