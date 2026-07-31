@@ -1,4 +1,4 @@
-from typing import Dict, Any, List
+from typing import Dict, Any
 from src.services.recommendation_service import recommendation_service
 from src.explainability.explainer import ModelExplainerAndFairness
 

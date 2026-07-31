@@ -3,8 +3,6 @@ Apache Airflow DAG for Amazon Product Recommendation System Pipeline
 Orchestrates data ingestion, validation, model training, MLflow tracking, quality gate evaluation, and API deployment.
 """
 
-import os
-import sys
 from datetime import datetime, timedelta
 from airflow import DAG
 from airflow.operators.python import PythonOperator

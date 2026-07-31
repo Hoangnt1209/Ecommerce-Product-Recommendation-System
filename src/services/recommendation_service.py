@@ -9,7 +9,7 @@ from src.models.classical_ml import SVDRecommender, ContentBasedRecommender
 from src.models.deep_learning import NeuralCollaborativeFiltering, NCFTrainer
 from src.models.hybrid import HybridRecommender
 from src.services.recommendation_cache import RecommendationCache
-from src.monitoring.metrics import MODEL_LOAD_TIME, ERROR_COUNT
+from src.monitoring.metrics import MODEL_LOAD_TIME
 
 class RecommendationService:
     def __init__(self):
